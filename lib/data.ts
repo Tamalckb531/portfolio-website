@@ -19,15 +19,19 @@ export const profile = {
   region: "Chittagong",
   country: "Bangladesh",
   about: [
-    "Hi, I'm Alex, a full-stack developer who enjoys building products that pair clean interfaces with solid, scalable backends.",
-    "I work mostly with TypeScript, React, Next.js, Node.js and PostgreSQL, and I like taking an idea from a rough sketch all the way to a deployed product.",
-    "This is sample content from the quietfolio template. Edit lib/data.ts, content/work.json and content/blog.json to make it yours.",
+    "I'm a mathematics student who fell in love with programming about five years ago. Since then, I've been spending most of my time learning, experimenting, and building things.",
+
+    "I enjoy creating developer tools, SaaS products, and solving problems with code. My usual stack includes TypeScript, React, Next.js, Node.js, and PostgreSQL. I'm also exploring AI and machine learning.",
+
+    "Outside programming, I'm really into mathematics, science, philosophy, and books. I also play guitar, sing, and enjoy exploring different kinds of music.",
+
+    "I like learning how things work and turning ideas into something real. There's still a lot I want to learn and build, and honestly, that's the fun part."
   ],
   snapshot: [
-    "Building full-stack products.",
-    "Designing clean, fast interfaces.",
-    "Writing about engineering.",
-    "Always learning something new.",
+    "Building agentic AI tools.",
+    "Product Hunt Top 5.",
+    "Exploring DevOps and infrastructure.",
+    "Turning ideas into products.",
   ],
 };
 
