@@ -193,3 +193,61 @@ export const stackGroups: Record<string, string[]> = {
     "Vitest"
   ],
 };
+
+
+export const skillIcons: Record<string, string> = {
+  TypeScript: "typescript",
+  JavaScript: "javascript",
+  Python: "python",
+  "C++": "cplusplus",
+  SQL: "postgresql",
+
+  React: "react",
+  "Next.js": "nextdotjs",
+  "Tailwind CSS": "tailwindcss",
+  "shadcn/ui": "shadcnui",
+  Zustand: "react",
+  "React Hook Form": "reacthookform",
+  "Framer Motion": "framer",
+
+  "Node.js": "nodedotjs",
+  "Nest.js": "NestJS",
+  "Express.js": "express",
+  Hono: "hono",
+  "gRPC": "grpc",
+  JWT: "jsonwebtokens",
+  Zod: "zod",
+  "Better Auth": "auth0",
+
+  PostgreSQL: "postgresql",
+  MongoDB: "mongodb",
+  "Drizzle ORM": "drizzle",
+
+  PyTorch: "pytorch",
+  "Neural Networks": "pytorch",
+  Autograd: "python",
+  LLMs: "openai",
+  RAG: "langchain",
+  "Agentic AI": "openai",
+
+  Docker: "docker",
+  Kubernetes: "kubernetes",
+  Nginx: "nginx",
+  AWS: "amazonaws",
+  Linux: "linux",
+  "GitHub Actions": "githubactions",
+  "CI/CD": "githubactions",
+
+  Cloudflare: "cloudflare",
+  Vercel: "vercel",
+  Supabase: "supabase",
+  Aiven: "aiven",
+
+  Vitest: "vitest",
+  Playwright: "playwright",
+
+  Git: "git",
+  GitHub: "github",
+  "VS Code": "visualstudiocode",
+  Monorepos: "turborepo",
+};
