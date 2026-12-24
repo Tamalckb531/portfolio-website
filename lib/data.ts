@@ -35,16 +35,16 @@ export const profile = {
   ],
 };
 
-export type Category = "Web" | "Mobile" | "Desktop" | "Tooling";
+export type Category = "Web" | "Chrome-Extension" | "Library";
 
-export const projectFilters: ("All" | Category)[] = ["All", "Web", "Mobile", "Desktop", "Tooling"];
+export const projectFilters: ("All" | Category)[] = ["All", "Web", "Chrome-Extension", "Library"];
 
 export const projects: {
   title: string;
   image: string;
   year: string;
   category: Category;
-  featured?: boolean;
+  paid?: boolean;
   status: "LIVE" | "WIP" | "PRIVATE";
   description: string;
   tags: string[];
@@ -54,55 +54,77 @@ export const projects: {
   caseStudy?: string;
 }[] = [
   {
-    title: "Northwind Dashboard",
-    image: "/img/projects/northwind-dashboard.jpg",
+    title: "Chitrogroho",
+    image: "/img/projects/chitrogroho.png",
     year: "2026",
     category: "Web",
-    featured: true,
+    paid: true,
     status: "LIVE",
     description:
-      "A sample analytics dashboard: real-time charts, role-based access and CSV export, built as a fast single-page app on a typed API.",
-    tags: ["React", "TypeScript", "Node.js", "PostgreSQL"],
-    live: "https://example.com",
-    repo: "https://github.com/octocat/Hello-World",
+      "A photography agency website paired with a custom CRM, featuring client management with spreadsheet-like editing, CSV export, a built-in photo editor, and an AI-assisted blog writer—all wrapped in a polished, visually rich experience.",
+    tags: ["Next.js", "Hono.js", "PostgreSQL", "cloudflare", "zustand"],
+    live: "https://www.chitrogroho.com",
     caseStudy: "/work/northwind-dashboard",
   },
   {
-    title: "Pocket Budget",
-    image: "/img/projects/pocket-budget.jpg",
+    title: "CDC",
+    image: "/img/projects/cdc.png",
     year: "2025",
-    category: "Mobile",
-    featured: true,
+    category: "Web",
+    paid:true,
     status: "LIVE",
     description:
-      "A sample personal-finance app that works offline first: log spending in seconds and sync when a connection returns.",
-    tags: ["React Native", "SQLite", "TypeScript"],
-    live: "https://example.com",
-    caseStudy: "/work/pocket-budget",
+      "A website for a disability-focused NGO that strengthened its public presence, supported fundraising efforts of over ৳2 lakh, and helped build credibility during its NGO Affairs Bureau registration process.",
+    tags: ["Next.js", "Typescript", "Motion"],
+    live: "https://centrefordisablesconcern.com",
   },
   {
-    title: "Plainfile CLI",
-    image: "/img/projects/plainfile-cli.jpg",
-    year: "2025",
-    category: "Tooling",
-    featured: true,
-    status: "LIVE",
+    title: "Rankdevs",
+    image: "/img/projects/rankdevs.png",
+    year: "2024",
+    category: "Web",
+    status: "WIP",
     description:
-      "A sample command-line tool that keeps folders of plain text files in sync, with conflict resolution and a dry-run mode.",
-    tags: ["Node.js", "CLI", "TypeScript"],
-    repo: "https://github.com/octocat/Hello-World",
+      "A developer productivity platform tracking coding activity, with 250+ users and a #5 Product Hunt launch.",
+    tags: ["Next.js", "vscode", "TypeScript", "docker", "hono.js"],
+    live: "https://www.rankdevs.com/",
+    repo: "https://github.com/Tamalckb531/rankdevs",
     caseStudy: "/work/plainfile-cli",
   },
   {
-    title: "Orbit Notes",
-    image: "/img/projects/orbit-notes.jpg",
-    year: "2026",
-    category: "Desktop",
+    title: "Codesign",
+    image: "/img/projects/codesign.png",
+    year: "2025",
+    category: "Web",
+    status: "LIVE",
+    description:
+    "A customizable code snippet sharing tool with support for multiple languages, custom backgrounds, and one-click copying.",
+    tags: ["Next.js", "React", "prismjs"],
+    live: "https://codesign-five.vercel.app/",
+    repo: "https://github.com/Tamalckb531/codesign",
+  },
+  {
+    title: "Gitopex",
+    image: "/img/projects/gitopex.png",
+    year: "2024",
+    category: "Chrome-Extension",
     status: "WIP",
     description:
-      "A sample desktop notes app with local-first storage and instant search. This entry has no case study, which is fine.",
-    tags: ["Electron", "React", "SQLite"],
-    repo: "https://github.com/octocat/Hello-World",
+      "An AI-powered Chrome extension that uses RAG to explore GitHub profiles and repositories, letting developers ask questions about any codebase.",
+    tags: ["React", "langchain", "pinecone", "prisma"],
+    repo: "https://github.com/Tamalckb531/gitopex",
+  },
+  {
+    title: "Scalergrad",
+    image: "/img/projects/scalergrad.png",
+    year: "2026",
+    category: "Library",
+    status: "LIVE",
+    description:
+      "A lightweight C++ autograd and neural network library inspired by micrograd, built from scratch for learning and experimentation.",
+    tags: ["Next.js", "React", "prismjs"],
+    repo: "https://github.com/Tamalckb531/scalergrad",
+    caseStudy: "/work/plainfile-cli",
   },
 ];
 
@@ -157,6 +179,7 @@ export const stackGroups: Record<string, string[]> = {
     "PostgreSQL",
     "MongoDB",
     "Qdrant",
+    "redis",
     "Drizzle ORM",
   ],
 
@@ -220,6 +243,8 @@ export const skillIcons: Record<string, string> = {
   "Better Auth": "auth0",
 
   PostgreSQL: "postgresql",
+  redis: "redis",
+  Qdrant: "qdrant",
   MongoDB: "mongodb",
   "Drizzle ORM": "drizzle",
 

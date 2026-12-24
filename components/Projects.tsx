@@ -51,7 +51,7 @@ export default function Projects() {
                 </div>
                 <div className="absolute inset-x-2.5 bottom-2.5 flex items-center justify-between">
                   <span className={`badge backdrop-blur-sm ${statusStyle[p.status]}`}>{p.status}</span>
-                  {p.featured && <span className="badge border-amber-500/40 bg-amber-500/10 text-amber-400 backdrop-blur-sm">FEATURED</span>}
+                  {p.paid && <span className="badge border-amber-500/40 bg-amber-500/10 text-amber-400 backdrop-blur-sm">CLIENT</span>}
                 </div>
               </div>
               <div className="mt-4 flex items-baseline justify-between px-1">
