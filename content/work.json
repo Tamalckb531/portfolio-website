@@ -1,199 +1,357 @@
 [
- {
-  "slug": "northwind-dashboard",
-  "title": "Northwind Dashboard: A Fast Analytics UI",
-  "date": "September 12, 2026",
-  "category": "Personal",
-  "tags": [
-   "React",
-   "TypeScript",
-   "Node.js",
-   "PostgreSQL"
-  ],
-  "cover": "/img/projects/northwind-dashboard.jpg",
-  "blocks": [
-   {
-    "t": "quote",
-    "x": "This is sample content that ships with the quietfolio template. Replace it with your own case study."
-   },
-   {
-    "t": "h2",
-    "x": "Overview"
-   },
-   {
-    "t": "p",
-    "x": "Northwind Dashboard is a **sample** analytics app used to show how a case study page looks: a cover image, a short intro, headings, lists, code and a table, all rendered from `content/work.json`."
-   },
-   {
-    "t": "p",
-    "x": "Good case studies answer three questions quickly: what was the problem, what did you build, and what changed because of it."
-   },
-   {
-    "t": "h2",
-    "x": "The problem"
-   },
-   {
-    "t": "p",
-    "x": "Teams were exporting spreadsheets by hand every Monday. Numbers were stale by Tuesday and nobody trusted the totals."
-   },
-   {
-    "t": "h2",
-    "x": "What I built"
-   },
-   {
-    "t": "ul",
-    "x": [
-     "**Live charts** — a typed API streams aggregates so the UI never recomputes them in the browser.",
-     "**Role-based access** — admins see everything, viewers see only their team.",
-     "**CSV export** — one click, the same numbers as the screen."
-    ]
-   },
-   {
-    "t": "h2",
-    "x": "A detail worth showing"
-   },
-   {
-    "t": "p",
-    "x": "Short code snippets render in a scrollable block. For example, the query that powers the weekly chart:"
-   },
-   {
-    "t": "code",
-    "x": "SELECT date_trunc('week', created_at) AS week, sum(amount) AS total\nFROM orders\nWHERE team_id = $1\nGROUP BY 1\nORDER BY 1;"
-   },
-   {
-    "t": "h2",
-    "x": "Results"
-   },
-   {
-    "t": "table",
-    "x": [
-     [
-      "Metric",
-      "Before",
-      "After"
-     ],
-     [
-      "Weekly report time",
-      "2 hours",
-      "Instant"
-     ],
-     [
-      "Dashboard load",
-      "4.1 s",
-      "0.9 s"
-     ],
-     [
-      "Support tickets about totals",
-      "12 / month",
-      "0"
-     ]
-    ]
-   },
-   {
-    "t": "h2",
-    "x": "Links"
-   },
-   {
-    "t": "p",
-    "x": "See the [live demo](https://example.com) or read [how this template works](/blog/getting-started-with-quietfolio)."
-   }
-  ]
- },
- {
-  "slug": "pocket-budget",
-  "title": "Pocket Budget: Offline-First Spending Tracker",
-  "date": "June 3, 2025",
-  "category": "Personal",
-  "tags": [
-   "React Native",
-   "SQLite",
-   "TypeScript"
-  ],
-  "cover": "/img/projects/pocket-budget.jpg",
-  "blocks": [
-   {
-    "t": "h2",
-    "x": "Overview"
-   },
-   {
-    "t": "p",
-    "x": "Pocket Budget is a **sample** mobile app. The goal: log an expense in under five seconds, even with no signal."
-   },
-   {
-    "t": "h2",
-    "x": "The constraint that shapes everything"
-   },
-   {
-    "t": "p",
-    "x": "People log spending in shops, on trains and in lifts. So the app treats \"offline\" as the normal state: every write goes to a local SQLite database first and syncs later."
-   },
-   {
-    "t": "h2",
-    "x": "How it works"
-   },
-   {
-    "t": "ol",
-    "x": [
-     "Write the expense to local storage immediately.",
-     "Mark it as pending in a sync queue.",
-     "When a connection returns, push the queue and pull remote changes.",
-     "Resolve conflicts by last-write-wins per field."
-    ]
-   },
-   {
-    "t": "h2",
-    "x": "What I'd do differently"
-   },
-   {
-    "t": "p",
-    "x": "Conflict resolution by timestamp is simple but can drop edits made on two devices at once. A per-field vector clock would be the next step."
-   }
-  ]
- },
- {
-  "slug": "plainfile-cli",
-  "title": "Plainfile CLI: Sync Folders of Text",
-  "date": "February 20, 2025",
-  "category": "Open Source",
-  "tags": [
-   "Node.js",
-   "CLI",
-   "TypeScript"
-  ],
-  "cover": "/img/projects/plainfile-cli.jpg",
-  "blocks": [
-   {
-    "t": "h2",
-    "x": "Overview"
-   },
-   {
-    "t": "p",
-    "x": "Plainfile is a **sample** command-line tool that keeps folders of plain text files in sync, with a `--dry-run` mode so you can see changes before they happen."
-   },
-   {
-    "t": "h2",
-    "x": "Usage"
-   },
-   {
-    "t": "code",
-    "x": "npm install -g plainfile\nplainfile sync ./notes ./backup --dry-run\nplainfile sync ./notes ./backup"
-   },
-   {
-    "t": "h2",
-    "x": "Design goals"
-   },
-   {
-    "t": "ul",
-    "x": [
-     "**Predictable** — the same inputs always produce the same result.",
-     "**Reversible** — nothing is deleted without a confirmation or a backup.",
-     "**Fast** — content hashes are cached between runs."
-    ]
-   },
-   {
-    "t": "p",
-    "x": "The source is on [GitHub](https://github.com/octocat/Hello-World)."
-   }
-  ]
- }
+    {
+        "slug": "chitrogroho",
+        "title": "ChitroGroho: A Photography Website & Custom CRM",
+        "date": "2026",
+        "category": "Client Work",
+        "tags": [
+            "Next.js",
+            "Hono.js",
+            "PostgreSQL",
+            "Drizzle ORM",
+            "Cloudflare R2",
+            "Cloudflare Workers",
+            "Zustand",
+            "shadcn/ui",
+            "Framer Motion"
+        ],
+        "cover": "/img/projects/chitrogroho.png",
+        "blocks": [
+            {
+                "t": "quote",
+                "x": "A photography business deserves more than a beautiful website. It needs a system that makes running the business just as effortless."
+            },
+            {
+                "t": "h2",
+                "x": "Overview"
+            },
+            {
+                "t": "p",
+                "x": "ChitroGroho is a photography agency based in the US. I was initially approached to build a visually appealing website that could showcase their photography work and establish a strong online presence. What started as a website project eventually grew into something bigger: a complete custom CRM to help them manage their day-to-day operations."
+            },
+            {
+                "t": "p",
+                "x": "The project ended up having two separate applications: a public-facing photography website and an internal CRM. Both were designed around the agency's needs, with a shared backend powering their content and business data."
+            },
+            {
+                "t": "h2",
+                "x": "The challenge"
+            },
+            {
+                "t": "p",
+                "x": "The agency wanted a website that felt modern, elegant, and visually rich without becoming overwhelming. At the same time, managing clients, finances, photography content, and blog posts across different tools was not ideal. They wanted one place to handle these operations without sacrificing the quality of their public-facing website."
+            },
+            {
+                "t": "p",
+                "x": "The challenge was to create two very different experiences: an immersive website for visitors and a practical, efficient workspace for the people running the agency."
+            },
+            {
+                "t": "h2",
+                "x": "The public website"
+            },
+            {
+                "t": "p",
+                "x": "I started with the public-facing website, focusing heavily on visual direction and user experience. Taking inspiration from modern, design-focused websites, I worked on creating a clean layout with thoughtful spacing, smooth transitions, and subtle animations."
+            },
+            {
+                "t": "ul",
+                "x": [
+                    "**Visual storytelling** — designed around the agency's photography, giving their work the attention it deserves.",
+                    "**Smooth interactions** — used Framer Motion to add subtle animations and make navigation feel more natural.",
+                    "**Content-driven sections** — photography galleries, videos, and blog content that the agency can manage through its CRM."
+                ]
+            },
+            {
+                "t": "h2",
+                "x": "Building the CRM"
+            },
+            {
+                "t": "p",
+                "x": "The second application was where things got interesting. I built a dedicated CRM so the agency could manage its operations from a single dashboard."
+            },
+            {
+                "t": "ul",
+                "x": [
+                    "**Client management** — a spreadsheet-like table with searchable, filterable client records and editable information.",
+                    "**Basic finance tracking** — a dedicated area to keep track of client-related financial information.",
+                    "**Photography manager** — upload and organize photos, with a built-in mini photo editor before publishing.",
+                    "**Video manager** — add YouTube URLs and manage the videos displayed on the public website.",
+                    "**Blog writer** — create and manage blog posts without having to touch the codebase.",
+                    "**CSV export** — export client records for external use and reporting."
+                ]
+            },
+            {
+                "t": "p",
+                "x": "I wanted the CRM to feel like a proper workspace rather than another collection of admin forms. So I focused on making everyday operations simple, with searchable tables, clear navigation, and reusable interface components."
+            },
+            {
+                "t": "h2",
+                "x": "Architecture & infrastructure"
+            },
+            {
+                "t": "p",
+                "x": "With two separate frontend applications sharing the same data, I needed a backend that could handle content management, client records, and media storage reliably. I built the API using Hono.js and deployed it on Cloudflare."
+            },
+            {
+                "t": "ul",
+                "x": [
+                    "**Hono.js** — a lightweight backend API powering both applications.",
+                    "**PostgreSQL + Drizzle ORM** — relational data storage with a type-safe database layer, hosted on Aiven.",
+                    "**Cloudflare R2** — object storage for the agency's photos and videos.",
+                    "**Cloudflare** — hosting the backend API close to users.",
+                    "**Vercel** — deploying both the public website and the CRM frontend independently."
+                ]
+            },
+            {
+                "t": "p",
+                "x": "Keeping the applications separate made their responsibilities clearer: the public website focused on presentation, the CRM handled internal operations, and the backend connected everything together."
+            },
+            {
+                "t": "h2",
+                "x": "A detail worth highlighting"
+            },
+            {
+                "t": "p",
+                "x": "One feature I particularly enjoyed building was the client manager. Instead of forcing the agency to navigate through individual forms for every update, I created a spreadsheet-like experience with inline editing, filtering, searching, and CSV export. It made managing a growing list of clients feel much more familiar and efficient."
+            },
+            {
+                "t": "p",
+                "x": "The mini photo editor was another interesting addition. The agency could make basic adjustments to images directly inside the CRM before using them on the public website, reducing the need to switch between tools for simple tasks."
+            },
+            {
+                "t": "h2",
+                "x": "The outcome"
+            },
+            {
+                "t": "p",
+                "x": "ChitroGroho evolved from a standalone website into a connected digital platform for the agency. They now have a dedicated public presence to showcase their work and an internal system to manage clients, finances, photos, videos, and blog content."
+            },
+            {
+                "t": "p",
+                "x": "For me, this project was a valuable experience in understanding how a real business operates and translating those needs into software. It pushed me beyond building interfaces and gave me the opportunity to work across product design, backend development, database architecture, media storage, and deployment."
+            },
+            {
+                "t": "h2",
+                "x": "Links"
+            },
+            {
+                "t": "p",
+                "x": "Explore the [ChitroGroho website](https://www.chitrogroho.com)."
+            }
+        ]
+    },
+    {
+        "slug": "rankdevs",
+        "title": "RankDevs: Turning Coding Activity Into Progress",
+        "date": "2024",
+        "category": "Personal",
+        "tags": [
+            "Next.js",
+            "TypeScript",
+            "Hono.js",
+            "PostgreSQL",
+            "VS Code Extension",
+            "Docker",
+            "AWS"
+        ],
+        "cover": "/img/projects/rankdevs.png",
+        "blocks": [
+            {
+                "t": "quote",
+                "x": "I wanted a way to measure my progress as a developer. So I decided to build one."
+            },
+            {
+                "t": "h2",
+                "x": "Overview"
+            },
+            {
+                "t": "p",
+                "x": "RankDevs started with a simple personal problem. When I began learning programming, I wanted to understand how much time I was actually spending coding and whether I was making consistent progress. Existing tools didn't quite offer the experience I had in mind, so I started building my own."
+            },
+            {
+                "t": "p",
+                "x": "Eventually, it grew into a developer productivity platform with a VS Code extension, an interactive dashboard, coding activity reports, leaderboards, and integrations with platforms like GitHub, LeetCode, and Codeforces. What started as a personal experiment eventually attracted **250+ users** and reached **Top 5 on Product Hunt**."
+            },
+            {
+                "t": "h2",
+                "x": "See it in action"
+            },
+            {
+                "t": "p",
+                "x": "I created this promotional video to introduce RankDevs to the developer community. I shared it across Reddit and Twitter, which helped bring the product in front of developers and eventually grow its user base."
+            },
+            {
+                "t": "p",
+                "x": "[Watch the RankDevs product video](https://youtu.be/4X9HC_VI7Pg)"
+            },
+            {
+                "t": "h2",
+                "x": "The product"
+            },
+            {
+                "t": "ul",
+                "x": [
+                    "**VS Code extension** — tracks coding activity in the background and records daily programming progress.",
+                    "**Interactive dashboard** — brings coding statistics, activity history, and developer insights into one place.",
+                    "**Developer integrations** — combines data from GitHub, LeetCode, and Codeforces.",
+                    "**Detailed reports** — helps developers understand their coding habits and consistency over time.",
+                    "**Leaderboard** — lets developers compare their programming activity and stay motivated."
+                ]
+            },
+            {
+                "t": "h2",
+                "x": "Architecture & tech stack"
+            },
+            {
+                "t": "p",
+                "x": "I built the dashboard using Next.js and TypeScript, with Zustand for client-side state management and TanStack Query for server state. React Hook Form and Zod handled forms and validation, while NextAuth managed authentication."
+            },
+            {
+                "t": "p",
+                "x": "The backend was built with Hono.js and PostgreSQL. I containerized the services using Docker and deployed the application on AWS EC2, with Nginx handling reverse proxying. I also developed the VS Code extension as a separate application that communicated with the backend."
+            },
+            {
+                "t": "h2",
+                "x": "Making it scale efficiently"
+            },
+            {
+                "t": "p",
+                "x": "One of my biggest challenges was keeping the platform efficient as more developers joined. I spent considerable time optimizing the data processing and leaderboard system rather than simply adding more server resources."
+            },
+            {
+                "t": "ul",
+                "x": [
+                    "**Leaderboard caching** — implemented binary-search-based lookup to retrieve cached leaderboard results more efficiently.",
+                    "**Distributed calculation** — moved the leaderboard timing-window calculation engine into the VS Code extension, using users' own machines to perform calculations instead of repeatedly putting that workload on the server.",
+                    "**Reduced server overhead** — shifted computation closer to the source of activity, allowing the backend to focus more on storing and serving data."
+                ]
+            },
+            {
+                "t": "p",
+                "x": "The most interesting part was realizing that the extension could do more than collect activity. It could also take responsibility for computation that would otherwise consume server resources. That architectural decision changed how I approached the platform."
+            },
+            {
+                "t": "h2",
+                "x": "Getting the product out there"
+            },
+            {
+                "t": "p",
+                "x": "Building the product was only half the work. I also created a promotional video and shared it with developer communities on Reddit and Twitter. The response helped RankDevs grow beyond my personal use case and reach more than 250 users."
+            },
+            {
+                "t": "p",
+                "x": "One of the highlights was getting featured in the **Top 5 on Product Hunt**. For an independently built product, seeing people discover and engage with something I had created was a rewarding experience."
+            },
+            {
+                "t": "h2",
+                "x": "Where it stands today"
+            },
+            {
+                "t": "p",
+                "x": "The public website is still accessible, but the product's backend is currently offline. Its original AWS EC2 free-tier period expired, and I haven't brought the infrastructure back online yet."
+            },
+            {
+                "t": "p",
+                "x": "Even though RankDevs is not actively running today, it remains one of my most meaningful projects. It taught me how to take an idea from a personal problem to a product used by hundreds of developers, while giving me hands-on experience with architecture, infrastructure, optimization, and product distribution."
+            },
+            {
+                "t": "h2",
+                "x": "Links"
+            },
+            {
+                "t": "p",
+                "x": "Explore the [RankDevs website](https://www.rankdevs.com/), browse the [GitHub repository](https://github.com/Tamalckb531/rankdevs), or see its [Product Hunt launch](https://www.producthunt.com/products/rankdevs)."
+            }
+        ]
+    },
+    {
+        "slug": "scalergrad",
+        "title": "ScalerGrad: Building Autograd from Scratch in C++",
+        "date": "2026",
+        "category": "Open Source",
+        "tags": [
+            "C++",
+            "Autograd",
+            "Machine Learning",
+            "Neural Networks",
+            "vcpkg"
+        ],
+        "cover": "/img/projects/scalergrad.png",
+        "blocks": [
+            {
+                "t": "h2",
+                "x": "Overview"
+            },
+            {
+                "t": "p",
+                "x": "ScalerGrad is a lightweight, header-only C++ library that implements reverse-mode automatic differentiation and a small neural network library on top of it. Inspired by Andrej Karpathy's micrograd, I built it to understand how gradients flow through computation graphs and how neural networks learn, all the way down to the underlying mathematics."
+            },
+            {
+                "t": "h2",
+                "x": "The Autograd Engine"
+            },
+            {
+                "t": "p",
+                "x": "At its core, ScalerGrad builds a dynamically constructed directed acyclic graph (DAG) of scalar Value objects. Every arithmetic operation creates a new node and records how it was computed. When backward propagation is triggered, the engine traverses the graph in reverse topological order and applies the chain rule to accumulate gradients."
+            },
+            {
+                "t": "p",
+                "x": "The engine supports basic arithmetic operations, power, exponential, and hyperbolic tangent functions. Values are shared through std::shared_ptr, allowing computation nodes to be reused across multiple operations without losing their connections in the graph."
+            },
+            {
+                "t": "h2",
+                "x": "Building Neural Networks"
+            },
+            {
+                "t": "p",
+                "x": "On top of the autograd engine, I implemented Neuron, Layer, and MLP abstractions. They provide a simple, PyTorch-inspired API for building and training feed-forward neural networks without manually working with individual Value objects."
+            },
+            {
+                "t": "p",
+                "x": "The library includes the essential pieces of a training loop: forward propagation, loss calculation, gradient computation, gradient resetting, and gradient descent. The example trains a multi-layer perceptron to learn a small set of input-output mappings."
+            },
+            {
+                "t": "h2",
+                "x": "Visualizing Computation Graphs"
+            },
+            {
+                "t": "p",
+                "x": "Understanding backpropagation becomes much easier when you can see the computation graph. ScalerGrad includes a visualization utility that traces the graph from a given output and generates a Graphviz DOT file, with an optional SVG rendering. Each node displays its value and gradient, making the flow of computation easier to inspect."
+            },
+            {
+                "t": "img",
+                "x": "/img/projects/graph.png"
+            },
+            {
+                "t": "h2",
+                "x": "Distribution and Installation"
+            },
+            {
+                "t": "p",
+                "x": "ScalerGrad is a header-only C++ library and includes CMake integration. I also prepared a vcpkg port and submitted it to the official Microsoft vcpkg registry, making package-manager-based installation possible once the port is accepted."
+            },
+            {
+                "t": "h2",
+                "x": "What I Learned"
+            },
+            {
+                "t": "ul",
+                "x": [
+                    "How reverse-mode automatic differentiation works internally.",
+                    "How to construct and traverse a dynamic computation graph.",
+                    "How the chain rule powers backpropagation in neural networks.",
+                    "How to design a reusable C++ library with a clean API.",
+                    "How to package and distribute a C++ library through vcpkg."
+                ]
+            },
+            {
+                "t": "p",
+                "x": "ScalerGrad is an ongoing learning project, but it represents an important step in my journey toward understanding machine learning beyond high-level frameworks."
+            },
+            {
+                "t": "p",
+                "x": "Explore the [GitHub repository](https://github.com/Tamalckb531/scalergrad) to see the implementation and examples."
+            }
+        ]
+    }
 ]

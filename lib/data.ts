@@ -64,7 +64,7 @@ export const projects: {
       "A photography agency website paired with a custom CRM, featuring client management with spreadsheet-like editing, CSV export, a built-in photo editor, and an AI-assisted blog writer—all wrapped in a polished, visually rich experience.",
     tags: ["Next.js", "Hono.js", "PostgreSQL", "cloudflare", "zustand"],
     live: "https://www.chitrogroho.com",
-    caseStudy: "/work/northwind-dashboard",
+    caseStudy: "/work/chitrogroho",
   },
   {
     title: "CDC",
@@ -81,7 +81,7 @@ export const projects: {
   {
     title: "Rankdevs",
     image: "/img/projects/rankdevs.png",
-    year: "2024",
+    year: "2025",
     category: "Web",
     status: "WIP",
     description:
@@ -89,7 +89,7 @@ export const projects: {
     tags: ["Next.js", "vscode", "TypeScript", "docker", "hono.js"],
     live: "https://www.rankdevs.com/",
     repo: "https://github.com/Tamalckb531/rankdevs",
-    caseStudy: "/work/plainfile-cli",
+    caseStudy: "/work/rankdevs",
   },
   {
     title: "Codesign",
@@ -106,7 +106,7 @@ export const projects: {
   {
     title: "Gitopex",
     image: "/img/projects/gitopex.png",
-    year: "2024",
+    year: "2025",
     category: "Chrome-Extension",
     status: "WIP",
     description:
@@ -124,7 +124,7 @@ export const projects: {
       "A lightweight C++ autograd and neural network library inspired by micrograd, built from scratch for learning and experimentation.",
     tags: ["Next.js", "React", "prismjs"],
     repo: "https://github.com/Tamalckb531/scalergrad",
-    caseStudy: "/work/plainfile-cli",
+    caseStudy: "/work/scalergrad",
   },
 ];
 
