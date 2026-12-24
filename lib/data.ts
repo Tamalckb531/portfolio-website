@@ -108,16 +108,16 @@ export const projects: {
 
 export const experience = [
   {
-    role: "Senior Full Stack Developer",
-    company: "Acme Corp",
-    period: "2023 – Present",
-    body: "Sample entry. Lead a small team building customer-facing web products, from architecture and APIs to CI/CD and performance budgets.",
+    role: "Freelance Full Stack Developer",
+    company: "Independent",
+    period: "2024 – Present",
+    body: "Worked with clients to build web applications and custom solutions, handling everything from frontend development to backend systems and deployment.",
   },
   {
-    role: "Full Stack Developer",
-    company: "Globex",
-    period: "2020 – 2023",
-    body: "Sample entry. Built and shipped internal tools and a public dashboard used by thousands of people every week.",
+    role: "Open Source Contributor",
+    company: "Cal.com",
+    period: "2026",
+    body: "Contributed to Cal.com by merging several pull requests, fixing issues, improving existing code, and collaborating with the open-source community.",
   },
 ];
 
