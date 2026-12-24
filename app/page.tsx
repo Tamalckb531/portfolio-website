@@ -9,6 +9,7 @@ import JsonLd from "@/components/JsonLd";
 import { personJsonLd, websiteJsonLd, PERSON_ID } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import { profile } from "@/lib/data";
+import VideoResume from "@/components/VideoResume";
 
 export default function Home() {
   return (
@@ -27,6 +28,8 @@ export default function Home() {
         <Hero />
         <div className="stripe" />
         <About />
+        <div className="stripe" />
+        <VideoResume />
         <div className="stripe" />
         <Projects />
         <div className="stripe" />
