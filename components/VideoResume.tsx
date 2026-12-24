@@ -10,7 +10,7 @@ const VideoResume = () => {
 
         <div className="video-resume">
           <iframe
-            src="https://www.youtube-nocookie.com/embed/4X9HC_VI7Pg"
+            src="https://www.youtube.com/embed/4X9HC_VI7Pg?si=gOcwBnoKcS1bnIMR"
             title="Tamal Chakraborty - Video Resume"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowFullScreen

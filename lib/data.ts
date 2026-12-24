@@ -9,7 +9,7 @@ export const profile = {
   location: "Chittagong, Bangladesh",
   timezone: "GMT+6",
   email: "ckbtamaldipnew@gmail.com",
-  github: "github.com/Tamalckb531",
+  github: "https://github.com/Tamalckb531",
   githubUser: "Tamalckb531",
   linkedin: "https://www.linkedin.com/in/tamal-chakraborty-dip/",
   x: "https://x.com/TamalCDip",
