@@ -122,9 +122,74 @@ export const experience = [
 ];
 
 export const stackGroups: Record<string, string[]> = {
-  Languages: ["TypeScript", "JavaScript", "Python", "SQL"],
-  Frontend: ["React", "Next.js", "Tailwind CSS", "Framer Motion"],
-  Backend: ["Node.js", "PostgreSQL", "Redis", "GraphQL", "REST"],
-  "DevOps & Cloud": ["Docker", "GitHub Actions", "Vercel", "Netlify"],
-  Tools: ["Git", "Figma", "Playwright", "Vitest"],
+  Languages: [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "C++",
+    "Rust",
+    "SQL",
+  ],
+
+  Frontend: [
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "shadcn/ui",
+    "Zustand",
+    "React Hook Form",
+    "Framer Motion",
+  ],
+
+  Backend: [
+    "Node.js",
+    "Express.js",
+    "Hono",
+    "Nest.Js",
+    "REST APIs",
+    "gRPC",
+    "JWT",
+    "Zod",
+    "Better Auth",
+  ],
+
+  DBMS: [
+    "PostgreSQL",
+    "MongoDB",
+    "Qdrant",
+    "Drizzle ORM",
+  ],
+
+  AI_ML: [
+    "PyTorch",
+    "Neural Networks",
+    "Autograd",
+    "LLMs",
+    "RAG",
+    "Agentic AI",
+  ],
+
+  DevOps_Infra: [
+    "Docker",
+    "Kubernetes",
+    "Nginx",
+    "AWS",
+    "Linux",
+    "GitHub Actions",
+    "CI/CD",
+  ],
+
+  Cloud: [
+    "Cloudflare",
+    "Vercel",
+    "Supabase",
+    "Aiven",
+  ],
+  Tools: [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Monorepos",
+    "Vitest"
+  ],
 };

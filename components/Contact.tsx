@@ -11,7 +11,7 @@ export default function Contact() {
         {posts.slice(0, 3).map((p) => (
           <li key={p.slug}>
             <Link href={`/blog/${p.slug}`}
-              className="flex items-center justify-between gap-4 px-6 py-4 transition-colors hover:bg-[var(--hover)]">
+              className="flex items-center justify-between gap-4 px-6 py-4 transition-colors hover:bg-(--hover)">
               <span className="text-[14px]">{p.title}</span>
               <span className="shrink-0 font-mono text-xs text-soft">{p.date}</span>
             </Link>
@@ -26,7 +26,10 @@ export default function Contact() {
         <p>Open to interesting work and collaborations. Say hi:</p>
         <EmailLink className="mt-3 inline-block font-mono text-fg underline underline-offset-4">
           {profile.email}
-        </EmailLink>
+        </EmailLink> <br />
+        <div className="mt-3 inline-block font-mono text-fg underline-offset-4">
+          01876102054 - WhatsApp
+        </div>
         <div className="mt-4 flex gap-4 font-mono text-xs">
           <a href={profile.github} target="_blank" rel="noreferrer" className="hover:text-fg">GitHub</a>
           <a href={profile.linkedin} target="_blank" rel="noreferrer" className="hover:text-fg">LinkedIn</a>
