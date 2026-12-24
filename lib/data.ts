@@ -3,21 +3,21 @@
  * Case studies and blog posts live in content/work.json and content/blog.json.
  */
 export const profile = {
-  name: "Alex Morgan",
-  short: "Alex",
-  role: "Full Stack Developer",
-  location: "Anywhere, Earth",
-  timezone: "UTC",
-  email: "hello@example.com",
-  github: "https://github.com/octocat",
-  githubUser: "octocat", // powers the GitHub activity graph
-  linkedin: "https://www.linkedin.com/in/your-handle",
-  x: "https://x.com/your_handle",
-  resume: "/resume", // the generated /resume page; point to your own PDF URL if you prefer
+  name: "Tamal Chakraborty",
+  short: "Tamal",
+  role: "Agentic Full Stack Developer",
+  location: "Chittagong, Bangladesh",
+  timezone: "GMT+6",
+  email: "ckbtamaldipnew@gmail.com",
+  github: "github.com/Tamalckb531",
+  githubUser: "Tamalckb531",
+  linkedin: "https://www.linkedin.com/in/tamal-chakraborty-dip/",
+  x: "https://x.com/TamalCDip",
+  resume: "/resume",
   avatar: "/img/avatar.jpeg",
   // Optional, used for structured data. Leave empty strings to omit.
-  region: "",
-  country: "",
+  region: "Chittagong",
+  country: "Bangladesh",
   about: [
     "Hi, I'm Alex, a full-stack developer who enjoys building products that pair clean interfaces with solid, scalable backends.",
     "I work mostly with TypeScript, React, Next.js, Node.js and PostgreSQL, and I like taking an idea from a rough sketch all the way to a deployed product.",
