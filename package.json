@@ -6,12 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "typecheck": "next typegen && tsc --noEmit",
-    "validate": "node scripts/validate-content.mjs",
-    "check": "npm run lint && npm run typecheck && npm run validate && npm run build",
-    "resume": "bash scripts/make_resume_pdf.sh",
-    "deploy:pages": "bash scripts/deploy_pages.sh"
+    "lint": "eslint"
   },
   "dependencies": {
     "framer-motion": "^13.4.6",
@@ -34,8 +29,7 @@
     "node": ">=20.9"
   },
   "description": "A minimal, fast, accessible and SEO-first developer portfolio template: Next.js, Tailwind CSS, projects, case studies and a blog.",
-  "license": "MIT",
-  "author": "Muhammed Swalahudheen C V",
+  "author": "Tamal Chakraborty",
   "keywords": [
     "portfolio",
     "developer-portfolio",
@@ -46,13 +40,5 @@
     "seo",
     "template",
     "open-source"
-  ],
-  "homepage": "https://salahu01.github.io/quietfolio-template/",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/salahu01/quietfolio-template.git"
-  },
-  "bugs": {
-    "url": "https://github.com/salahu01/quietfolio-template/issues"
-  }
+  ]
 }
