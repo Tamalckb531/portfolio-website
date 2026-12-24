@@ -10,6 +10,7 @@ import { personJsonLd, websiteJsonLd, PERSON_ID } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import { profile } from "@/lib/data";
 import VideoResume from "@/components/VideoResume";
+import BeyondCode from "@/components/BeyondCode";
 
 export default function Home() {
   return (
@@ -38,6 +39,8 @@ export default function Home() {
         <TechStack />
         <div className="stripe" />
         <GitHubActivity />
+        <div className="stripe" />
+        <BeyondCode />
         <div className="stripe" />
         <Contact />
       </main>
